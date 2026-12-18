@@ -1,0 +1,6 @@
+# dsh-marvis bundle patch.
+# 一行 insert 挂载 Host 半身：既注册 Marvis LLM provider，也注册 marvis_fix 网络修复工具。
+- insert:
+    - id: marvis2
+      name: 'dsh-marvis-all-in-one'
+      config: {}

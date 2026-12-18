@@ -1,0 +1,45 @@
+{
+  "name": "dsh-marvis-all-in-one",
+  "version": "1.0.0",
+  "description": "在 DeepSeek Harness 里直接接入腾讯 Marvis 模型（DeepSeek V4.1 Flash / V4 Pro、Claude、GPT-5.4、混元，免 API Key、自动续期），并附带 marvis_fix 网络修复工具（代理/风控/Chrome/Antigravity 一键修）。装一个插件，登录一次 Marvis 客户端，之后即可在 DSH 里一直用模型。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "fixer-scripts",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "verify": "node probe/verify.mjs"
+  },
+  "keywords": [
+    "dsh", "dsh-plugin", "dsh-bundle", "marvis", "llm-provider",
+    "tencent", "deepseek", "hunyuan", "network-fixer"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "~4.1.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OMaleZJH/dsh-marvis-all-in-one.git"
+  },
+  "license": "MIT"
+}
